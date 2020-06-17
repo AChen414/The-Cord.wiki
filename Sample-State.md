@@ -85,6 +85,13 @@
         authorId: 1,
         channelId: 23
       }
+    },
+    serverUsers: {
+      50: {
+        id: 50,
+        userId: 1,
+        serverId: 15
+      }
     }
   },
   ui: {
