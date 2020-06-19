@@ -13,11 +13,11 @@
 ### 4. Channels (6/25/2020 2 days)
 * Users can view channels in servers 
 * Server owner can create, edit, and delete channels
-### 5. Live Chat (6/29/2020 3 days)
+### 5. Live Chat (6/27/2020 3 days)
 * Users in a server can send messages through channels
 * Users can edit and delete their messages
 * Users can see messages in channels from other users and themself
-### 6. Direct Messaging (7/2/2020 1.5 days)
+### 6. Direct Messaging (6/30/2020 1.5 days)
 * Users can send messages between each other
 * Users can edit/delete their messages
 ### 7. Production README (7/2/2020 0.5 days)
