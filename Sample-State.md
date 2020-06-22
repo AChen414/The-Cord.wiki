@@ -22,16 +22,12 @@
       15: {
         id: 15,
         name: "Chief Beef Salsa",
-        ownerId: 1,
-        userIds: [1, 2, 3],
-        channelIds: [21, 22]
+        ownerId: 1
       },
       16: {
         id: 16,
         name: "App Academy",
-        ownerId: 3,
-        userIds: [1, 2, 3],
-        channelIds: [23, 24]
+        ownerId: 3
       },
     },
     channels: {
@@ -39,13 +35,11 @@
         id: 21,
         name: "general discussion",
         serverId: 15,
-        messageIds: [100, 101, 102]
       },
       23: {
         id: 23,
         name: "20-04-06-sf",
         serverId: 16,
-        messageIds: [200, 201, 202]
       },
     },
     messages: {
