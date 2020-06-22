@@ -5,23 +5,17 @@
       1: {
         id: 1,
         username: "scooby_jrue",
-        email: "achen414@gmail.com",
-        ownedServersId: [15],
-        serverIds: [15, 16]
+        email: "achen414@gmail.com"
       },
       2: {
         id: 2,
         username: "faker",
-        email: "faker@skt1.com",
-        ownedServersId: [],
-        serverIds: [15, 16]
+        email: "faker@skt1.com"
       },
       3: {
         id: 3,
         username: "carlos123",
-        email: "carlos123@appacademy.com",
-        ownedServersId: [16],
-        serverIds: [15, 16]
+        email: "carlos123@appacademy.com"
       },
     },
     servers: {
