@@ -3,14 +3,14 @@
 | **column name**   | **data type** | **details**|
 | -------------     |:-------------:| :------|
 | `id`              | integer       | not null, primary key|
-| `username`        | string        | not null, indexed |
+| `username`        | string        | not null, indexed, unique |
 | `email`           | string        | not null, indexed, unique |
 | `password_digest` | string        | not null |
 | `session_token`   | string        | not null, indexed, unique |
 | `created_at`      | string        | not null |
 | `updated_at`      | string        | not null |
 
-* index on `username` for faster lookup (discord usernames aren't unique)
+* index on `username` for faster lookup
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 ----------------
@@ -22,12 +22,12 @@
 | **column name**   | **data type** | **details**|
 | -------------     |:-------------:| :------|
 | `id`              | integer       | not null, primary key|
-| `name`            | string        | not null, indexed |
+| `name`            | string        | not null, indexed, unique |
 | `owner_id`        | integer       | not null, indexed, foreign_key|
 | `created_at`      | string        | not null |
 | `updated_at`      | string        | not null |
 
-* index on `name` (server names aren't unique)
+* index on `name`
 * index on `owner_id, unique: true`
 * `owner_id` references `users`
 -----
