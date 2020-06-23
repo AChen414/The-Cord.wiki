@@ -30,3 +30,8 @@ Following Routes will render components in (Main Component):
   * `ChannelForm`
 * `/servers/:server_id/channels/:channel_id`
   * `ChannelMessagesForm`
+
+## Modals
+* `ServerForm`
+* `ChannelForm`
+* `ChannelMessagesForm`
